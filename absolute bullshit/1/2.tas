@@ -1,0 +1,55 @@
+RecordCount: 710
+
+console load map/2
+  37
+   1,J
+   3,L
+   4
+   1,L
+   4
+   2,L
+   5,R,D
+   1,R,J
+   1,L,J
+   1,R,J
+   1,R,K,G
+   1,R,J,G
+   1,R,K
+   1,R
+   1,R
+   3,R
+   1,R,J,G
+  10,R
+   1,R,J
+   1,R
+   2,R,J,G
+   6,R
+   1,R,K,G
+  14,R
+   8,R,D
+   1,R,D,J
+   1,L
+   1,J,G
+   1,R
+   1,L
+  16,R
+   1,R,J,G
+   1,R,K,G
+
+   3
+   9,L
+   1,R,J
+   6,R
+   9,R,J
+  14,R
+  13,R,J
+   1,L,K,G
+Repeat, 4
+   1,J,G
+   1,K,G
+EndRepeat
+   1,J,G
+   1,L,K,G
+   1,L,J,G
+  14,L
+  12
