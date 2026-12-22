@@ -1,0 +1,23 @@
+RecordCount: 133
+Unsafe
+SelectCampaign, ItsDash16_Climbstorm, Trans Rights
+   1,J
+Set, CheatMode, true
+   1
+Read,[FCG],Start
+ 110
+   1,X
+ 165
+   1,O
+
+  83
+   1,S
+   5
+   1,X
+  20
+   1,N
+  52
+   1,R
+ 300
+   1,R
+ 300,C
