@@ -1,4 +1,4 @@
-RecordCount: 18398
+RecordCount: 18643
 
 console load ItsDash16_Climbstorm/Climbstorm
    1
@@ -924,7 +924,6 @@ EndRepeat
    1,R,J,G
    2,R,K,G
   11,R
-
 Repeat, 12
    2,R,D
    1,R
@@ -938,6 +937,7 @@ EndRepeat
    2,R,D
    1,R
   40
+
 #lvl_c-02
 Repeat, 10
    2,R,D
@@ -965,6 +965,9 @@ EndRepeat
    7,R,K
    1,R
   31,R,J
+
+
+
    1,R,K,G
    6,R,J,G
    6,R
@@ -1021,7 +1024,6 @@ EndRepeat
    2,R,D
    7,R
   40
-
 #lvl_d-00
    2,R
    1,R,J
@@ -1066,18 +1068,21 @@ EndRepeat
   13,R,D,J
   10,K,G
    1,L,K
-  12,L
-   6,L,D,J
-   1,R,K,G
-   9,R
+   5,L
+   7
+   1,L,J
+   7,L
+   1,L,J
+   2,K,G
+   4
+   1,R
+   1,R,J,G
+  11,R
    1,R,J
    6,R
    1,R,J
-   6,R
-   1,R,J
-   6,R
-   1,R,J
-  19,R,D
+  11,R,D
+   8,D
    1,J
   11,R,J
    1,L,J
@@ -1325,4 +1330,4 @@ EndRepeat
    1,J
  325
 
-ChapterTime: 2:34.972(9116)
+ChapterTime: 2:34.938(9114)
