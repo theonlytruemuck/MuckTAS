@@ -1,0 +1,19 @@
+RecordCount: 179
+Repeat, 10000
+console load map/2 6876 -22392
+   1
+  37
+  10,Z
+   5,J
+  13,Z
+   4,J
+  11,Z
+   5,J
+  13,Z
+   4,J
+  15,Z
+
+  40
+  13,Z
+  16
+EndRepeat
